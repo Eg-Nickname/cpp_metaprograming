@@ -5,7 +5,7 @@ add_executable(unit_tests test_cases.cpp)
 target_link_libraries(unit_tests
     PRIVATE
     gtest_main
-    template_project_library_name
+    metaprograming_toy_examples
 )
 
 # Register tests with CTest
